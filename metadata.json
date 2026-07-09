@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Calculadora de Viabilidade Sebrae",
+  "description": "Calculadora inteligente para analisar a viabilidade financeira de contratos do Sebrae.",
+  "requestFramePermissions": []
+}
